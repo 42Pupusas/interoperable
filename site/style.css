@@ -1,0 +1,160 @@
+:root {
+	--text: rgb(0 0 0 / 0.95);
+	--muted: rgb(0 0 0 / 0.75);
+	--line: rgb(0 0 0 / 0.05);
+	--background: #fff;
+	--logo-filter: none;
+	--serif: "Iowan Old Style", Charter, "Bitstream Charter", Georgia, serif;
+	color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		--text: rgb(255 255 255 / 0.92);
+		--muted: rgb(255 255 255 / 0.7);
+		--line: rgb(255 255 255 / 0.1);
+		--background: #111;
+		--logo-filter: invert(1);
+	}
+}
+
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	background: var(--background);
+	color: var(--text);
+	font-family: var(--serif);
+	font-size: 18px;
+	line-height: 28px;
+	-webkit-font-smoothing: antialiased;
+	text-rendering: optimizeLegibility;
+}
+
+main {
+	display: flex;
+	flex-direction: column;
+	gap: 48px;
+	padding: 64px 24px;
+}
+
+a {
+	color: inherit;
+	text-decoration: underline;
+	text-decoration-thickness: 1px;
+	text-underline-offset: 3px;
+}
+
+.caption {
+	font-size: 14px;
+	line-height: 20px;
+	font-weight: 400;
+}
+
+header {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 16px;
+	text-align: center;
+}
+
+h1 {
+	font-size: clamp(44px, 10vw, 76px);
+	line-height: 1.05;
+	font-weight: 400;
+	letter-spacing: -0.033em;
+	text-wrap: balance;
+}
+
+.subtitle {
+	max-width: 60ch;
+	text-wrap: balance;
+}
+
+.signatories {
+	width: 100%;
+	max-width: 944px;
+	margin: 0 auto;
+	padding: 32px 0;
+	border-top: 1px solid var(--line);
+	border-bottom: 1px solid var(--line);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 16px;
+}
+
+.signatories h2 {
+	font-style: italic;
+}
+
+.signatories ul {
+	list-style: none;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 16px 48px;
+}
+
+.signatories li {
+	width: 140px;
+	aspect-ratio: 5 / 2;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.signatories img {
+	display: block;
+	width: 112px;
+	height: auto;
+	filter: var(--logo-filter);
+}
+
+.letter {
+	width: 100%;
+	max-width: 614px;
+	margin: 0 auto;
+}
+
+.letter > * + * {
+	margin-top: 16px;
+}
+
+.letter hr {
+	border: 0;
+	border-top: 1px solid var(--line);
+	margin: 32px 0;
+}
+
+.letter hr + * {
+	margin-top: 0;
+}
+
+.letter blockquote {
+	padding-left: 20px;
+	border-left: 2px solid var(--line);
+	color: var(--muted);
+}
+
+@media (min-width: 640px) {
+	main {
+		gap: 64px;
+		padding: 96px 40px;
+	}
+
+	header {
+		gap: 32px;
+	}
+}
+
+@media (min-width: 1280px) {
+	main {
+		gap: 72px;
+		padding-block: 160px;
+	}
+}
