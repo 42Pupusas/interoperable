@@ -3,6 +3,8 @@ title: 相互運用可能なコンテキスト
 subtitle: 相互運用性に許可はいらない。
 lastUpdated: "最終更新：{date}"
 signedBy: 署名者
+signers: 署名者
+allSigners: すべての署名者を見る
 label: 日本語
 search: 言語を切り替え...
 ---

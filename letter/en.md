@@ -4,6 +4,8 @@ subtitle: Interoperability requires no permission.
 date: 2026-12-07
 lastUpdated: "Last updated {date}"
 signedBy: Signed by
+signers: Signers
+allSigners: See all signers
 label: English
 search: Switch language...
 ---

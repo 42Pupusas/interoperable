@@ -3,6 +3,8 @@ title: Contesto interoperabile
 subtitle: L’interoperabilità non richiede permessi.
 lastUpdated: "Ultimo aggiornamento: {date}"
 signedBy: Firmato da
+signers: Firmatari
+allSigners: Vedi tutti i firmatari
 label: Italiano
 search: Cambia lingua...
 ---

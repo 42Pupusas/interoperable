@@ -81,11 +81,45 @@ h1 {
 	margin: 0 auto;
 	padding: 32px 0;
 	border-top: 1px solid var(--line);
-	border-bottom: 1px solid var(--line);
 	display: flex;
 	flex-direction: column;
 	align-items: center;
 	gap: 16px;
+}
+
+.signatories > a {
+	margin-top: 32px;
+	color: var(--muted);
+}
+
+h1 a {
+	text-decoration: none;
+}
+
+.signers {
+	width: 100%;
+	max-width: 614px;
+	margin: 0 auto;
+	columns: 4 160px;
+	column-gap: 32px;
+	list-style: none;
+}
+
+.signers li {
+	break-inside: avoid;
+	padding-bottom: 12px;
+}
+
+.signers a {
+	display: block;
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+	text-decoration: none;
+}
+
+.signers a:hover {
+	text-decoration: underline;
 }
 
 .signatories h2 {

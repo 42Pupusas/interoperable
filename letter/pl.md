@@ -3,6 +3,8 @@ title: Interoperacyjny kontekst
 subtitle: Interoperacyjność nie wymaga pozwolenia.
 lastUpdated: "Ostatnia aktualizacja: {date}"
 signedBy: Sygnatariusze
+signers: Sygnatariusze
+allSigners: Zobacz wszystkich sygnatariuszy
 label: Polski
 search: Zmień język...
 ---

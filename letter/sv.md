@@ -3,6 +3,8 @@ title: Interoperabel kontext
 subtitle: Interoperabilitet kräver inget tillstånd.
 lastUpdated: "Senast uppdaterad {date}"
 signedBy: Undertecknat av
+signers: Undertecknare
+allSigners: Se alla undertecknare
 label: Svenska
 search: Byt språk...
 ---

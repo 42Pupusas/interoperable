@@ -3,6 +3,8 @@ title: 상호운용 가능한 컨텍스트
 subtitle: 상호운용성에는 허가가 필요 없습니다.
 lastUpdated: "최종 업데이트: {date}"
 signedBy: 서명자
+signers: 서명자
+allSigners: 모든 서명자 보기
 label: 한국어
 search: 언어 전환...
 ---

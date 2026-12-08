@@ -3,6 +3,8 @@ title: Interoperabler Kontext
 subtitle: Interoperabilität braucht keine Erlaubnis.
 lastUpdated: "Zuletzt aktualisiert: {date}"
 signedBy: Unterzeichnet von
+signers: Unterzeichnende
+allSigners: Alle Unterzeichnenden ansehen
 label: Deutsch
 search: Sprache wechseln...
 ---

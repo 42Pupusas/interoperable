@@ -3,6 +3,8 @@ title: سياق قابل للتشغيل البيني
 subtitle: التشغيل البيني لا يحتاج إلى إذن.
 lastUpdated: "آخر تحديث: {date}"
 signedBy: الموقّعون
+signers: الموقّعون
+allSigners: عرض جميع الموقّعين
 label: العربية
 search: بدّل اللغة...
 ---

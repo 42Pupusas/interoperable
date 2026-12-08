@@ -22,12 +22,13 @@
 		}
 	}
 	if (!target || target === cur || langs.indexOf(target) === -1) return;
-	location.replace((target === "en" ? "/" : "/" + target + "/") + location.search + location.hash);
+	var page = location.pathname.replace(new RegExp("^/(" + langs.join("|") + ")(?=/)"), "");
+	location.replace((target === "en" ? "" : "/" + target) + page + location.search + location.hash);
 })();
 </script>
-<title data-i18n="title"></title>
+<title data-i18n="pageTitle"></title>
 <meta name="description" data-i18n="subtitle" content="">
-<meta property="og:title" data-i18n="title" content="">
+<meta property="og:title" data-i18n="pageTitle" content="">
 <meta property="og:description" data-i18n="subtitle" content="">
 <meta property="og:url" content="https://interoperable.md/">
 <meta property="og:type" content="website">
@@ -45,20 +46,7 @@
 	</div>
 </details>
 <main>
-	<header>
-		<p class="caption" data-i18n="lastUpdated"></p>
-		<h1 data-i18n="title"></h1>
-		<p class="caption subtitle" data-i18n="subtitle"></p>
-	</header>
-
-	<article class="letter" data-i18n="letter"></article>
-
-	<section class="signatories" aria-labelledby="signatories-bottom">
-		<h2 class="caption" id="signatories-bottom" data-i18n="signedBy"></h2>
-		<ul>
-<!-- signers -->
-		</ul>
-	</section>
+<!-- main -->
 </main>
 <script>
 (function () {

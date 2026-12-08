@@ -3,6 +3,8 @@ title: Contexto interoperável
 subtitle: Interoperabilidade não exige permissão.
 lastUpdated: "Última atualização: {date}"
 signedBy: Assinado por
+signers: Signatários
+allSigners: Ver todos os signatários
 label: Português (Brasil)
 search: Mudar idioma...
 ---

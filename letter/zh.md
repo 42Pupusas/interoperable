@@ -3,6 +3,8 @@ title: 可互操作的上下文
 subtitle: 互操作性无需许可。
 lastUpdated: "最后更新：{date}"
 signedBy: 签署方
+signers: 签署方
+allSigners: 查看所有签署方
 label: 简体中文
 search: 切换语言...
 ---

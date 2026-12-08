@@ -3,6 +3,8 @@ title: Context interoperabil
 subtitle: Interoperabilitatea nu cere permisiune.
 lastUpdated: "Ultima actualizare: {date}"
 signedBy: Semnat de
+signers: Semnatari
+allSigners: Vedeți toți semnatarii
 label: Română
 search: Schimbați limba...
 ---
