@@ -19,7 +19,11 @@ const featured = parseList("featured.md")
 	.map(({ name, url }) => `\t\t\t<li><a href="${escape(url)}"><img src="/${logoPath(name, "featured.md").slice("site/".length)}" alt="${escape(name)}"></a></li>`)
 	.join("\n");
 const signers = parseList("signers.md")
-	.map(({ name, url, formats }) => `\t\t<li><a href="${escape(url)}">${escape(name)}</a>${formats && `<span title="${escape(formats)}">${escape(formats)}</span>`}</li>`)
+	.map(({ name, url, formats }) => {
+		if (!formats) throw new Error(`signers.md: ${name} should list its formats and protocols, e.g. - [Obsidian](https://obsidian.md/): .md, .canvas, .base`);
+		const pills = formats.split(", ").map(f => `<span>${escape(f.replace(/^\./, ""))}</span>`).join("");
+		return `\t\t<li><a href="${escape(url)}">${escape(name)}</a><span>${pills}</span></li>`;
+	})
 	.join("\n");
 
 const layout = read("src/layout.html");

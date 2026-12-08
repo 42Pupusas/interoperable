@@ -122,13 +122,20 @@ h1 a {
 	text-decoration: underline;
 }
 
-.signers span {
-	display: block;
-	overflow: hidden;
-	white-space: nowrap;
-	text-overflow: ellipsis;
-	font-size: 14px;
-	line-height: 20px;
+.signers li > span {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+	margin-top: 4px;
+}
+
+.signers li > span > span {
+	padding: 0 6px;
+	border-radius: 4px;
+	background: var(--line);
+	font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+	font-size: 12px;
+	line-height: 18px;
 	color: var(--muted);
 }
 

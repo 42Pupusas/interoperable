@@ -1,7 +1,6 @@
 # Signers
 
 - [AgentsORG](https://agents.org.in/): .yaml
-- [AuthenticDoc](https://authenticdoc.online/)
 - [Cecil](https://cecil.app/): .md
 - [Copilot for Obsidian](https://www.obsidiancopilot.com/): .md, ACP
 - [Doto](https://github.com/trevortomesh/doto): .doto
@@ -16,7 +15,6 @@
 - [MeetingWords](https://meetingwords.org/): .md, .sqlite
 - [Mempipe](https://www.mempipe.ai/): .md, .csv, .docx, .pptx, .pdf, MCP
 - [Mergio](https://owliai.com/mergio): .md, Git
-- [Momentum](https://tacticoai.com/)
 - [moss](https://mosspub.com/): .md, .json, .csv
 - [mysetup.ai](https://mysetup.ai/): .md, .json
 - [Obsidian](https://obsidian.md/): .md, .canvas, .base
@@ -28,9 +26,7 @@
 - [Relay](https://relay.md/): .md
 - [renCal](https://rencal.org/): .ics
 - [SilverBullet](https://silverbullet.md/): .md
-- [Slate](https://voltern.net/)
 - [specgit](https://specgit.com/): .md, .canvas, .base, Git
-- [Timer.Coffee](https://www.timer.coffee/)
 - [v2](https://v2editor.com/): .md, Git
 - [VibeOffice](https://vibeoffice.work/): .docx, .xlsx, .pptx, .md, .csv
 - [Voice Inbox](https://voiceinbox.com/): .md, Git
