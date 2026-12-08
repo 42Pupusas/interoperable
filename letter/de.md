@@ -12,7 +12,7 @@ search: Sprache wechseln...
 
 Die Idee der Interoperabilität ist in [Gefahr](https://interoperable-context.org/de/letter).
 
-Wenn deine Daten bei einem Drittanbieter liegen, ist es *keine* Interoperabilität, zwei Apps über eine API zu verbinden. Das ist genehmigungspflichtiger Zugriff.
+Wenn deine Daten bei einem Drittanbieter liegen, ist es *keine* Interoperabilität, zwei Apps über eine proprietäre API zu verbinden. Das ist genehmigungspflichtiger Zugriff.
 
 Wenn du ein aktives Konto oder die Erlaubnis eines Anbieters brauchst, um deine Arbeit mitzunehmen, gehört dir dein Kontext nicht. Der Anbieter hat deine Daten, entscheidet, welche Tools darauf zugreifen dürfen, und kann jederzeit [seine Nutzungsbedingungen ändern](https://stephango.com/self-guarantee).
 

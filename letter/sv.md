@@ -12,7 +12,7 @@ search: Byt språk...
 
 Idén om interoperabilitet är i [fara](https://interoperable-context.org/letter).
 
-När dina data lagras av en tredje part är det *inte* interoperabilitet att koppla ihop två appar via ett API. Det är åtkomst som kräver tillstånd.
+När dina data lagras av en tredje part är det *inte* interoperabilitet att koppla ihop två appar via ett proprietärt API. Det är åtkomst som kräver tillstånd.
 
 Om det krävs ett aktivt konto eller en leverantörs tillstånd för att flytta ditt arbete äger du inte din kontext. Leverantören har dina data, bestämmer vilka verktyg som får komma åt dem och kan [ändra sina användarvillkor](https://stephango.com/self-guarantee) när som helst.
 

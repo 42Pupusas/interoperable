@@ -13,7 +13,7 @@ search: Switch language...
 
 The idea of interoperability is in [danger](https://interoperable-context.org/letter).
 
-When your data is stored by a third party, connecting two apps through an API is *not* interoperability. It’s permissioned access.
+When your data is stored by a third party, connecting two apps through a proprietary API is *not* interoperability. It’s permissioned access.
 
 If moving your work requires an active account or a vendor’s permission, you do not own your context. The vendor has your data, decides which tools can access it, and can [change its terms of service](https://stephango.com/self-guarantee) at any time.
 

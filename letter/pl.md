@@ -12,7 +12,7 @@ search: Zmień język...
 
 Idea interoperacyjności jest w [niebezpieczeństwie](https://interoperable-context.org/letter).
 
-Gdy twoje dane przechowuje strona trzecia, połączenie dwóch aplikacji przez API *nie* jest interoperacyjnością. To dostęp za pozwoleniem.
+Gdy twoje dane przechowuje strona trzecia, połączenie dwóch aplikacji przez zamknięte API *nie* jest interoperacyjnością. To dostęp za pozwoleniem.
 
 Jeśli przeniesienie pracy wymaga aktywnego konta lub zgody dostawcy, twój kontekst nie należy do ciebie. To dostawca ma twoje dane, decyduje, które narzędzia mają do nich dostęp, i w każdej chwili może [zmienić regulamin](https://stephango.com/self-guarantee).
 

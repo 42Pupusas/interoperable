@@ -12,7 +12,7 @@ search: Schimbați limba...
 
 Ideea de interoperabilitate este în [pericol](https://interoperable-context.org/letter).
 
-Când datele voastre sunt stocate de un terț, conectarea a două aplicații printr-un API *nu* este interoperabilitate. Este acces cu permisiune.
+Când datele voastre sunt stocate de un terț, conectarea a două aplicații printr-un API proprietar *nu* este interoperabilitate. Este acces cu permisiune.
 
 Dacă mutarea muncii voastre necesită un cont activ sau permisiunea unui furnizor, propriul context nu vă aparține. Furnizorul are datele voastre, decide ce instrumente pot avea acces la ele și își poate [schimba termenii de utilizare](https://stephango.com/self-guarantee) în orice moment.
 

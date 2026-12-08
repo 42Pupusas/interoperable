@@ -12,7 +12,7 @@ search: Cambia lingua...
 
 L’idea di interoperabilità è in [pericolo](https://interoperable-context.org/letter).
 
-Quando i tuoi dati sono archiviati da una terza parte, collegare due app tramite API *non* è interoperabilità. È accesso su permesso.
+Quando i tuoi dati sono archiviati da una terza parte, collegare due app tramite un’API proprietaria *non* è interoperabilità. È accesso su permesso.
 
 Se per spostare il tuo lavoro servono un account attivo o il permesso di un fornitore, il tuo contesto non ti appartiene. Il fornitore ha i tuoi dati, decide quali strumenti possono accedervi e può [cambiare i termini di servizio](https://stephango.com/self-guarantee) in qualsiasi momento.
 

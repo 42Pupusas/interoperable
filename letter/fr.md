@@ -12,7 +12,7 @@ search: Changer de langue...
 
 L’idée d’interopérabilité est en [danger](https://interoperable-context.org/letter).
 
-Lorsque vos données sont stockées par un tiers, connecter deux applications via une API n’est *pas* de l’interopérabilité. C’est un accès soumis à autorisation.
+Lorsque vos données sont stockées par un tiers, connecter deux applications via une API propriétaire n’est *pas* de l’interopérabilité. C’est un accès soumis à autorisation.
 
 Si déplacer votre travail exige un compte actif ou l’autorisation d’un fournisseur, votre contexte ne vous appartient pas. Le fournisseur détient vos données, décide quels outils peuvent y accéder et peut [modifier ses conditions d’utilisation](https://stephango.com/self-guarantee) à tout moment.
 
