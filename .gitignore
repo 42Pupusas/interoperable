@@ -1,1 +1,4 @@
 .DS_Store
+site/index.html
+site/*/
+!site/assets/

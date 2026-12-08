@@ -159,3 +159,95 @@ h1 {
 		padding-block: 160px;
 	}
 }
+
+.languages {
+	position: absolute;
+	top: 16px;
+	inset-inline-end: 16px;
+	z-index: 1;
+	font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+	font-size: 13px;
+	line-height: 18px;
+}
+
+.languages summary {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	padding: 4px 8px;
+	border-radius: 8px;
+	color: var(--muted);
+	cursor: pointer;
+	list-style: none;
+}
+
+.languages summary::-webkit-details-marker {
+	display: none;
+}
+
+.languages summary:hover,
+.languages[open] summary {
+	color: var(--text);
+	background: var(--line);
+}
+
+.languages-menu {
+	position: absolute;
+	top: 100%;
+	inset-inline-end: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	margin-top: 4px;
+	padding: 4px;
+	width: 176px;
+	background: var(--background);
+	border: 1px solid var(--line);
+	border-radius: 8px;
+	box-shadow: 0 4px 16px rgb(0 0 0 / 0.08);
+}
+
+.languages input {
+	width: 100%;
+	padding: 4px 8px;
+	font: inherit;
+	color: var(--text);
+	background: var(--line);
+	border: 0;
+	border-radius: 4px;
+	outline: none;
+}
+
+.languages ul {
+	max-height: 240px;
+	overflow-y: auto;
+	list-style: none;
+}
+
+.languages a {
+	display: block;
+	padding: 4px 8px;
+	border-radius: 4px;
+	color: var(--muted);
+	text-decoration: none;
+}
+
+.languages a:hover,
+.languages a:focus-visible,
+.languages a[aria-current] {
+	color: var(--text);
+	background: var(--line);
+	outline: none;
+}
+
+:is(:lang(ar), :lang(bn), :lang(ja), :lang(ko), :lang(zh)) h1 {
+	letter-spacing: 0;
+}
+
+:lang(ja) :is(h1, .subtitle) {
+	word-break: auto-phrase;
+}
+
+:lang(ko) {
+	word-break: keep-all;
+}
