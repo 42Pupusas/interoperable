@@ -122,6 +122,16 @@ h1 a {
 	text-decoration: underline;
 }
 
+.signers span {
+	display: block;
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+	font-size: 14px;
+	line-height: 20px;
+	color: var(--muted);
+}
+
 .signatories h2 {
 	font-style: italic;
 }

@@ -19,7 +19,7 @@ const featured = parseList("featured.md")
 	.map(({ name, url }) => `\t\t\t<li><a href="${escape(url)}"><img src="/${logoPath(name, "featured.md").slice("site/".length)}" alt="${escape(name)}"></a></li>`)
 	.join("\n");
 const signers = parseList("signers.md")
-	.map(({ name, url }) => `\t\t<li><a href="${escape(url)}">${escape(name)}</a></li>`)
+	.map(({ name, url, formats }) => `\t\t<li><a href="${escape(url)}">${escape(name)}</a>${formats && `<span title="${escape(formats)}">${escape(formats)}</span>`}</li>`)
 	.join("\n");
 
 const layout = read("src/layout.html");
@@ -100,9 +100,9 @@ function parseList(file) {
 	const list = [];
 	read(file).split("\n").forEach((line, i) => {
 		if (!line.startsWith("- ")) return;
-		const [, name, url] = line.match(/^- \[([^\]]+)\]\((https?:\/\/[^)\s]+)\)$/) ?? [];
-		if (!name) throw new Error(`${file} line ${i + 1} should look like - [Name](https://example.com/)`);
-		list.push({ name, url });
+		const [, name, url, formats] = line.match(/^- \[([^\]]+)\]\((https?:\/\/[^)\s]+)\)(?:: (\S.*))?$/) ?? [];
+		if (!name) throw new Error(`${file} line ${i + 1} should look like - [Name](https://example.com/): Markdown, JSON`);
+		list.push({ name, url, formats: formats?.split(",").map(f => f.trim()).filter(Boolean).join(", ") ?? "" });
 	});
 	return list.sort((a, b) => a.name.localeCompare(b.name, "en", { sensitivity: "base" }));
 }

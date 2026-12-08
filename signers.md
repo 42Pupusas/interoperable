@@ -1,38 +1,38 @@
 # Signers
 
-- [AgentsORG](https://agents.org.in/)
+- [AgentsORG](https://agents.org.in/): .yaml
 - [AuthenticDoc](https://authenticdoc.online/)
-- [Cecil](https://cecil.app/)
-- [Copilot for Obsidian](https://www.obsidiancopilot.com/)
-- [Doto](https://github.com/trevortomesh/doto)
-- [Glyph](https://glyphformac.com/)
-- [illimité](https://illimite.io/)
-- [Jo](https://tryjo.app/)
-- [koru.do](https://koru.do/)
-- [Mains](https://mains.dev/)
-- [MarkdownPoint](https://markdownpoint.com/)
-- [Massive Wiki](https://massive.wiki/)
-- [mdbase](https://mdbase.dev/)
-- [MeetingWords](https://meetingwords.org/)
-- [Mempipe](https://www.mempipe.ai/)
-- [Mergio](https://owliai.com/mergio)
+- [Cecil](https://cecil.app/): .md
+- [Copilot for Obsidian](https://www.obsidiancopilot.com/): .md, ACP
+- [Doto](https://github.com/trevortomesh/doto): .doto
+- [Glyph](https://glyphformac.com/): .md, .excalidraw, Git
+- [illimité](https://illimite.io/): .md, .csv, .json
+- [Jo](https://tryjo.app/): .json
+- [koru.do](https://koru.do/): .md, .textbundle, MCP
+- [Mains](https://mains.dev/): .md, .json, .sqlite, Git
+- [MarkdownPoint](https://markdownpoint.com/): .md, .mdpoint
+- [Massive Wiki](https://massive.wiki/): .md, Git
+- [mdbase](https://mdbase.dev/): .md
+- [MeetingWords](https://meetingwords.org/): .md, .sqlite
+- [Mempipe](https://www.mempipe.ai/): .md, .csv, .docx, .pptx, .pdf, MCP
+- [Mergio](https://owliai.com/mergio): .md, Git
 - [Momentum](https://tacticoai.com/)
-- [moss](https://mosspub.com/)
-- [mysetup.ai](https://mysetup.ai/)
-- [Obsidian](https://obsidian.md/)
-- [Octarine](https://octarine.app/)
-- [OpenMachine](https://openmachine.app/)
-- [OpenWhispr](https://openwhispr.com/)
-- [outl](https://outl.app/)
-- [Pompom](https://withpompom.com/)
-- [Relay](https://relay.md/)
-- [renCal](https://rencal.org/)
-- [SilverBullet](https://silverbullet.md/)
+- [moss](https://mosspub.com/): .md, .json, .csv
+- [mysetup.ai](https://mysetup.ai/): .md, .json
+- [Obsidian](https://obsidian.md/): .md, .canvas, .base
+- [Octarine](https://octarine.app/): .md
+- [OpenMachine](https://openmachine.app/): .md
+- [OpenWhispr](https://openwhispr.com/): .md, .sqlite
+- [outl](https://outl.app/): .md
+- [Pompom](https://withpompom.com/): .md, Git
+- [Relay](https://relay.md/): .md
+- [renCal](https://rencal.org/): .ics
+- [SilverBullet](https://silverbullet.md/): .md
 - [Slate](https://voltern.net/)
-- [specgit](https://specgit.com/)
+- [specgit](https://specgit.com/): .md, .canvas, .base, Git
 - [Timer.Coffee](https://www.timer.coffee/)
-- [v2](https://v2editor.com/)
-- [VibeOffice](https://vibeoffice.work/)
-- [Voice Inbox](https://voiceinbox.com/)
-- [Writer Computer](https://writer.computer/)
-- [Yap](https://yap.tools/)
+- [v2](https://v2editor.com/): .md, Git
+- [VibeOffice](https://vibeoffice.work/): .docx, .xlsx, .pptx, .md, .csv
+- [Voice Inbox](https://voiceinbox.com/): .md, Git
+- [Writer Computer](https://writer.computer/): .md
+- [Yap](https://yap.tools/): MCP
