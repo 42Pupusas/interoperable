@@ -111,7 +111,8 @@ h1 {
 .signatories img {
 	display: block;
 	width: 112px;
-	height: auto;
+	height: 28px;
+	object-fit: contain;
 	filter: var(--logo-filter);
 }
 
