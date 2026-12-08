@@ -2,7 +2,15 @@ Source for [interoperable.md](https://interoperable.md/). Interoperability requi
 
 ## Sign the letter
 
-If you make a tool that supports [file over app](https://stephango.com/file-over-app), open a pull request and add it to [signers.md](signers.md), in alphabetical order, e.g. `- [Obsidian](https://obsidian.md/)`. Use the name of your tool, app, protocol or format, not your company. It will appear on [interoperable.md/signers](https://interoperable.md/signers/).
+If you make a tool that supports Interoperable Context, open a pull request and add it to [signers.md](signers.md), in alphabetical order, e.g. 
+
+```md
+- [Obsidian](https://obsidian.md/)
+```
+
+Use the name of your tool, app, protocol or format, not your company. It will appear on [interoperable.md/signers](https://interoperable.md/signers/).
+
+If you want to be considered for the Featured section, please add your logo to `/site/assets` as a monochromatic black SVG.
 
 ## Translations
 
