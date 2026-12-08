@@ -8,7 +8,7 @@ If you make a tool that supports Interoperable Context, open a pull request and 
 - [Obsidian](https://obsidian.md/): .md, .canvas, .base
 ```
 
-List only formats your tool reads and writes as its working data. Export formats are not considered interoperable. While other tools can read the export, but they can't edit the source.
+List only formats your tool reads and writes as its working data. Your app's export formats are not considered interoperable. While other tools can read the export, they can't edit your app's source.
 
 Use the name of your tool, app, protocol or format, not your company. It will appear on [interoperable.md/signers](https://interoperable.md/signers/).
 
