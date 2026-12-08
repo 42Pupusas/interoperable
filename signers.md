@@ -13,6 +13,7 @@
 - [mdbase](https://mdbase.dev/): .md, .yaml, .base
 - [MeetingWords](https://meetingwords.org/): .md, .sqlite
 - [Mempipe](https://www.mempipe.ai/): .md, .csv, .docx, .pptx, .pdf, mcp
+- [Momentum](https://momentumachines.com/): .sqlite, git
 - [Mergio](https://owliai.com/mergio): .md, git
 - [moss](https://mosspub.com/): .md, .json, .csv
 - [mysetup.ai](https://mysetup.ai/): .md, .json
