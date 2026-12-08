@@ -18,12 +18,16 @@ if (!/^\d{4}-\d{2}-\d{2}$/.test(date ?? "")) throw new Error('letter/en.md needs
 const featured = parseList("featured.md")
 	.map(({ name, url }) => `\t\t\t<li><a href="${escape(url)}"><img src="/${logoPath(name, "featured.md").slice("site/".length)}" alt="${escape(name)}"></a></li>`)
 	.join("\n");
-const signers = parseList("signers.md")
-	.map(({ name, url, formats }) => {
-		if (!formats) throw new Error(`signers.md: ${name} should list its formats and protocols, e.g. - [Obsidian](https://obsidian.md/): .md, .canvas, .base`);
-		const pills = formats.split(", ").map(f => `<span>${escape(f.replace(/^\./, ""))}</span>`).join("");
-		return `\t\t<li><a href="${escape(url)}">${escape(name)}</a><span>${pills}</span></li>`;
-	})
+const signerList = parseList("signers.md").map(({ name, url, formats }) => {
+	if (!formats) throw new Error(`signers.md: ${name} should list its formats and protocols, e.g. - [Obsidian](https://obsidian.md/): .md, .canvas, .base`);
+	return { name, url, formats: formats.toLowerCase().split(", ").map(f => f.replace(/^\./, "")) };
+});
+const signers = signerList
+	.map(({ name, url, formats }) => `\t\t<li data-formats="${escape(formats.join(","))}"><a href="${escape(url)}">${escape(name)}</a><span>${formats.map(f => `<span>${escape(f)}</span>`).join("")}</span></li>`)
+	.join("\n");
+const filters = [...new Set(signerList.flatMap(({ formats }) => formats))]
+	.sort()
+	.map(f => `\t\t<button type="button" aria-pressed="false">${escape(f)}</button>`)
 	.join("\n");
 
 const layout = read("src/layout.html");
@@ -61,6 +65,7 @@ for (const { slug, main } of pages) {
 			.replace("<!-- languages -->", menu)
 			.replace("<!-- featured -->", featured)
 			.replace("<!-- signers -->", signers)
+			.replace("<!-- filters -->", filters)
 			.replaceAll("<!-- letter page -->", path(lang, ""))
 			.replace("<!-- signers page -->", path(lang, "signers/"))
 			// Meta tags and the search field carry their text in attributes.

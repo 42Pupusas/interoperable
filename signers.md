@@ -1,34 +1,34 @@
 # Signers
 
 - [AgentsORG](https://agents.org.in/): .yaml
-- [Cecil](https://cecil.app/): .md
-- [Copilot for Obsidian](https://www.obsidiancopilot.com/): .md, ACP
+- [Cecil](https://cecil.app/): .md, .yaml
+- [Copilot for Obsidian](https://www.obsidiancopilot.com/): .md, acp
 - [Doto](https://github.com/trevortomesh/doto): .doto
-- [Glyph](https://glyphformac.com/): .md, .excalidraw, Git
+- [Glyph](https://glyphformac.com/): .md, .yaml, .excalidraw, git
 - [illimité](https://illimite.io/): .md, .csv, .json
 - [Jo](https://tryjo.app/): .json
-- [koru.do](https://koru.do/): .md, .textbundle, MCP
-- [Mains](https://mains.dev/): .md, .json, .sqlite, Git
+- [koru.do](https://koru.do/): .md, .textbundle, mcp
+- [Mains](https://mains.dev/): .md, .json, .sqlite, git
 - [MarkdownPoint](https://markdownpoint.com/): .md, .mdpoint
-- [Massive Wiki](https://massive.wiki/): .md, Git
-- [mdbase](https://mdbase.dev/): .md
+- [Massive Wiki](https://massive.wiki/): .md, .yaml, git
+- [mdbase](https://mdbase.dev/): .md, .yaml, .base
 - [MeetingWords](https://meetingwords.org/): .md, .sqlite
-- [Mempipe](https://www.mempipe.ai/): .md, .csv, .docx, .pptx, .pdf, MCP
-- [Mergio](https://owliai.com/mergio): .md, Git
+- [Mempipe](https://www.mempipe.ai/): .md, .csv, .docx, .pptx, .pdf, mcp
+- [Mergio](https://owliai.com/mergio): .md, git
 - [moss](https://mosspub.com/): .md, .json, .csv
 - [mysetup.ai](https://mysetup.ai/): .md, .json
-- [Obsidian](https://obsidian.md/): .md, .canvas, .base
+- [Obsidian](https://obsidian.md/): .md, .yaml, .canvas, .base, git
 - [Octarine](https://octarine.app/): .md
 - [OpenMachine](https://openmachine.app/): .md
 - [OpenWhispr](https://openwhispr.com/): .md, .sqlite
 - [outl](https://outl.app/): .md
-- [Pompom](https://withpompom.com/): .md, Git
+- [Pompom](https://withpompom.com/): .md, .yaml, git
 - [Relay](https://relay.md/): .md
 - [renCal](https://rencal.org/): .ics
 - [SilverBullet](https://silverbullet.md/): .md
-- [specgit](https://specgit.com/): .md, .canvas, .base, Git
-- [v2](https://v2editor.com/): .md, Git
+- [specgit](https://specgit.com/): .md, .canvas, .base, git
+- [v2](https://v2editor.com/): .md, git
 - [VibeOffice](https://vibeoffice.work/): .docx, .xlsx, .pptx, .md, .csv
-- [Voice Inbox](https://voiceinbox.com/): .md, Git
+- [Voice Inbox](https://voiceinbox.com/): .md, git
 - [Writer Computer](https://writer.computer/): .md
-- [Yap](https://yap.tools/): MCP
+- [Yap](https://yap.tools/): mcp

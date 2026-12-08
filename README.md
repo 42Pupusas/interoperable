@@ -2,7 +2,7 @@ Source for [interoperable.md](https://interoperable.md/). Interoperability requi
 
 ## Sign the letter
 
-If you make a tool that supports Interoperable Context, open a pull request and add it to [signers.md](signers.md), in alphabetical order, optionally followed by the open formats and protocols it supports, e.g. 
+If you make a tool that supports Interoperable Context, open a pull request and add it to [signers.md](signers.md), in alphabetical order, followed by the open file formats and protocols it supports in lowercase, e.g. 
 
 ```md
 - [Obsidian](https://obsidian.md/): .md, .canvas, .base

@@ -107,7 +107,8 @@ h1 a {
 
 .signers li {
 	break-inside: avoid;
-	padding-bottom: 12px;
+	padding: 10px 0;
+	border-top: 1px solid var(--line);
 }
 
 .signers a {
@@ -124,11 +125,41 @@ h1 a {
 
 .signers li > span {
 	display: flex;
-	flex-wrap: wrap;
 	gap: 4px;
 	margin-top: 4px;
+	overflow: hidden;
+	white-space: nowrap;
+	mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent);
 }
 
+[dir="rtl"] .signers li > span {
+	mask-image: linear-gradient(to left, #000 calc(100% - 24px), transparent);
+}
+
+.filters {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 6px;
+	max-width: 614px;
+	margin: 0 auto 48px;
+}
+
+.filters button {
+	border: 0;
+	cursor: pointer;
+}
+
+.filters button:hover {
+	color: var(--text);
+}
+
+.filters button[aria-pressed="true"] {
+	background: var(--text);
+	color: var(--background);
+}
+
+.filters button,
 .signers li > span > span {
 	padding: 0 6px;
 	border-radius: 4px;
