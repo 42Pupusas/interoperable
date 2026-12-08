@@ -6,6 +6,7 @@
 - [Doto](https://github.com/trevortomesh/doto): .doto
 - [Glyph](https://glyphformac.com/): .md, .yaml, .excalidraw, git
 - [Jo](https://tryjo.app/): .json
+- [JSON Canvas](https://jsoncanvas.org/): .canvas
 - [koru.do](https://koru.do/): .md, .textbundle, mcp
 - [Mains](https://mains.dev/): .sqlite, git
 - [MarkdownPoint](https://markdownpoint.com/): .md, .mdpoint
