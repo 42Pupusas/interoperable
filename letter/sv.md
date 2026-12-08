@@ -5,6 +5,7 @@ lastUpdated: "Senast uppdaterad {date}"
 signedBy: Undertecknat av
 signers: Undertecknare
 allSigners: Se alla undertecknare
+readLetter: Läs brevet
 label: Svenska
 search: Byt språk...
 ---

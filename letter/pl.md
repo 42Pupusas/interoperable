@@ -5,6 +5,7 @@ lastUpdated: "Ostatnia aktualizacja: {date}"
 signedBy: Sygnatariusze
 signers: Sygnatariusze
 allSigners: Zobacz wszystkich sygnatariuszy
+readLetter: Przeczytaj list
 label: Polski
 search: Zmień język...
 ---

@@ -6,6 +6,7 @@ lastUpdated: "Last updated {date}"
 signedBy: Signed by
 signers: Signers
 allSigners: See all signers
+readLetter: Read the letter
 label: English
 search: Switch language...
 ---

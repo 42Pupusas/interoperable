@@ -3,7 +3,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 
 
 const root = new URL("../", import.meta.url);
 const read = path => readFileSync(new URL(path, root), "utf8");
-const keys = ["title", "subtitle", "lastUpdated", "signedBy", "signers", "allSigners", "label", "search"];
+const keys = ["title", "subtitle", "lastUpdated", "signedBy", "signers", "allSigners", "readLetter", "label", "search"];
 const rtl = new Set(["ar"]);
 const englishNames = new Intl.DisplayNames("en", { type: "language" });
 
@@ -57,7 +57,7 @@ for (const { slug, main } of pages) {
 			.replace("<!-- languages -->", menu)
 			.replace("<!-- featured -->", featured)
 			.replace("<!-- signers -->", signers)
-			.replace("<!-- letter page -->", path(lang, ""))
+			.replaceAll("<!-- letter page -->", path(lang, ""))
 			.replace("<!-- signers page -->", path(lang, "signers/"))
 			// Meta tags and the search field carry their text in attributes.
 			.replace(/<(meta|input)\b[^>]*data-i18n="(\w+)"[^>]*>/g, (tag, name, key) =>

@@ -5,6 +5,7 @@ lastUpdated: "সর্বশেষ হালনাগাদ: {date}"
 signedBy: স্বাক্ষরকারী
 signers: স্বাক্ষরকারীরা
 allSigners: সব স্বাক্ষরকারী দেখুন
+readLetter: চিঠিটি পড়ুন
 label: বাংলা
 search: ভাষা পরিবর্তন করুন...
 ---

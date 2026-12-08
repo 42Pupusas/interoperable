@@ -5,6 +5,7 @@ lastUpdated: "Zuletzt aktualisiert: {date}"
 signedBy: Unterzeichnet von
 signers: Unterzeichnende
 allSigners: Alle Unterzeichnenden ansehen
+readLetter: Den Brief lesen
 label: Deutsch
 search: Sprache wechseln...
 ---

@@ -5,6 +5,7 @@ lastUpdated: "Последнее обновление: {date}"
 signedBy: Подписали
 signers: Подписавшие
 allSigners: Посмотреть всех подписавших
+readLetter: Прочитать письмо
 label: Русский
 search: Сменить язык...
 ---

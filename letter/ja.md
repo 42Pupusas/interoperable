@@ -5,6 +5,7 @@ lastUpdated: "最終更新：{date}"
 signedBy: 署名者
 signers: 署名者
 allSigners: すべての署名者を見る
+readLetter: 書簡を読む
 label: 日本語
 search: 言語を切り替え...
 ---

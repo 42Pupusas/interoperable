@@ -5,6 +5,7 @@ lastUpdated: "최종 업데이트: {date}"
 signedBy: 서명자
 signers: 서명자
 allSigners: 모든 서명자 보기
+readLetter: 서한 읽기
 label: 한국어
 search: 언어 전환...
 ---

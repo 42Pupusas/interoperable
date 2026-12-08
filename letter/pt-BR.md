@@ -5,6 +5,7 @@ lastUpdated: "Última atualização: {date}"
 signedBy: Assinado por
 signers: Signatários
 allSigners: Ver todos os signatários
+readLetter: Ler a carta
 label: Português (Brasil)
 search: Mudar idioma...
 ---

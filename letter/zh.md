@@ -5,6 +5,7 @@ lastUpdated: "最后更新：{date}"
 signedBy: 签署方
 signers: 签署方
 allSigners: 查看所有签署方
+readLetter: 阅读公开信
 label: 简体中文
 search: 切换语言...
 ---

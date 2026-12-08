@@ -5,6 +5,7 @@ lastUpdated: "آخر تحديث: {date}"
 signedBy: الموقّعون
 signers: الموقّعون
 allSigners: عرض جميع الموقّعين
+readLetter: اقرأ الرسالة
 label: العربية
 search: بدّل اللغة...
 ---
