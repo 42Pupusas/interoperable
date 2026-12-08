@@ -103,6 +103,8 @@ h1 a {
 	columns: 4 160px;
 	column-gap: 32px;
 	list-style: none;
+	/* Hides the divider above the first signer in each column. */
+	clip-path: inset(1px 0 0);
 }
 
 .signers li {
