@@ -5,10 +5,9 @@
 - [Copilot for Obsidian](https://www.obsidiancopilot.com/): .md, acp
 - [Doto](https://github.com/trevortomesh/doto): .doto
 - [Glyph](https://glyphformac.com/): .md, .yaml, .excalidraw, git
-- [illimité](https://illimite.io/): .md, .csv, .json
 - [Jo](https://tryjo.app/): .json
 - [koru.do](https://koru.do/): .md, .textbundle, mcp
-- [Mains](https://mains.dev/): .md, .json, .sqlite, git
+- [Mains](https://mains.dev/): .sqlite, git
 - [MarkdownPoint](https://markdownpoint.com/): .md, .mdpoint
 - [Massive Wiki](https://massive.wiki/): .md, .yaml, git
 - [mdbase](https://mdbase.dev/): .md, .yaml, .base

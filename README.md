@@ -8,6 +8,8 @@ If you make a tool that supports Interoperable Context, open a pull request and 
 - [Obsidian](https://obsidian.md/): .md, .canvas, .base
 ```
 
+List only formats your tool reads and writes as its working data. Export formats are not considered interoperable. While other tools can read the export, but they can't edit the source.
+
 Use the name of your tool, app, protocol or format, not your company. It will appear on [interoperable.md/signers](https://interoperable.md/signers/).
 
 If you want to be considered for the Featured section, please add your logo to `/site/assets` as a monochromatic black SVG.
