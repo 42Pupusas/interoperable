@@ -1,0 +1,21 @@
+name: Co-authors
+
+on: pull_request
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  co-authors:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          if gh api "repos/$GITHUB_REPOSITORY/pulls/$PR/commits" --paginate --jq '.[].commit.message' \
+            | grep -i '^co-authored-by:.*noreply@anthropic\.com'; then
+            echo "::error::Remove the Claude Co-authored-by line from your commits, e.g. with git commit --amend, then force-push."
+            exit 1
+          fi
