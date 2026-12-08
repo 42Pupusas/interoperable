@@ -12,7 +12,7 @@ List only formats your tool reads and writes as its working data. Your app's exp
 
 Use the name of your tool, app, protocol or format, not your company. It will appear on [interoperable.md/signers](https://interoperable.md/signers/).
 
-If you want to be considered for the Featured section, please add your logo to `/site/assets` as a monochromatic black SVG.
+If you want to be considered for the Featured section, add your logo to `/site/assets` as a monochromatic black SVG. Use the same name as your tool, in lowercase, with a hyphen in place of spaces and punctuation, e.g. "Note App" should be `site/assets/note-app.svg`.
 
 ## Translations
 
