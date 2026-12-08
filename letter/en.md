@@ -1,7 +1,7 @@
 ---
 title: Interoperable Context
 subtitle: Interoperability requires no permission.
-date: 2026-12-07
+date: 2026-12-08
 lastUpdated: "Last updated {date}"
 signedBy: Signed by
 signers: Signers
